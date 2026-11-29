@@ -1,0 +1,139 @@
+,conference_id,conference,conference_short_name,season_year,team_id,team
+0,151,American Conference,American,2026,5,UAB Blazers
+1,151,American Conference,American,2026,58,South Florida Bulls
+2,151,American Conference,American,2026,151,East Carolina Pirates
+3,151,American Conference,American,2026,202,Tulsa Golden Hurricane
+4,151,American Conference,American,2026,218,Temple Owls
+5,151,American Conference,American,2026,235,Memphis Tigers
+6,151,American Conference,American,2026,242,Rice Owls
+7,151,American Conference,American,2026,249,North Texas Mean Green
+8,151,American Conference,American,2026,349,Army Black Knights
+9,151,American Conference,American,2026,2226,Florida Atlantic Owls
+10,151,American Conference,American,2026,2426,Navy Midshipmen
+11,151,American Conference,American,2026,2429,Charlotte 49ers
+12,151,American Conference,American,2026,2636,UTSA Roadrunners
+13,151,American Conference,American,2026,2655,Tulane Green Wave
+14,1,Atlantic Coast Conference,ACC,2026,24,Stanford Cardinal
+15,1,Atlantic Coast Conference,ACC,2026,25,California Golden Bears
+16,1,Atlantic Coast Conference,ACC,2026,52,Florida State Seminoles
+17,1,Atlantic Coast Conference,ACC,2026,59,Georgia Tech Yellow Jackets
+18,1,Atlantic Coast Conference,ACC,2026,97,Louisville Cardinals
+19,1,Atlantic Coast Conference,ACC,2026,103,Boston College Eagles
+20,1,Atlantic Coast Conference,ACC,2026,150,Duke Blue Devils
+21,1,Atlantic Coast Conference,ACC,2026,152,NC State Wolfpack
+22,1,Atlantic Coast Conference,ACC,2026,153,North Carolina Tar Heels
+23,1,Atlantic Coast Conference,ACC,2026,154,Wake Forest Demon Deacons
+24,1,Atlantic Coast Conference,ACC,2026,183,Syracuse Orange
+25,1,Atlantic Coast Conference,ACC,2026,221,Pittsburgh Panthers
+26,1,Atlantic Coast Conference,ACC,2026,228,Clemson Tigers
+27,1,Atlantic Coast Conference,ACC,2026,258,Virginia Cavaliers
+28,1,Atlantic Coast Conference,ACC,2026,259,Virginia Tech Hokies
+29,1,Atlantic Coast Conference,ACC,2026,2390,Miami Hurricanes
+30,1,Atlantic Coast Conference,ACC,2026,2567,SMU Mustangs
+31,4,Big 12 Conference,Big 12,2026,9,Arizona State Sun Devils
+32,4,Big 12 Conference,Big 12,2026,12,Arizona Wildcats
+33,4,Big 12 Conference,Big 12,2026,38,Colorado Buffaloes
+34,4,Big 12 Conference,Big 12,2026,66,Iowa State Cyclones
+35,4,Big 12 Conference,Big 12,2026,197,Oklahoma State Cowboys
+36,4,Big 12 Conference,Big 12,2026,239,Baylor Bears
+37,4,Big 12 Conference,Big 12,2026,248,Houston Cougars
+38,4,Big 12 Conference,Big 12,2026,252,BYU Cougars
+39,4,Big 12 Conference,Big 12,2026,254,Utah Utes
+40,4,Big 12 Conference,Big 12,2026,277,West Virginia Mountaineers
+41,4,Big 12 Conference,Big 12,2026,2116,UCF Knights
+42,4,Big 12 Conference,Big 12,2026,2132,Cincinnati Bearcats
+43,4,Big 12 Conference,Big 12,2026,2305,Kansas Jayhawks
+44,4,Big 12 Conference,Big 12,2026,2306,Kansas State Wildcats
+45,4,Big 12 Conference,Big 12,2026,2628,TCU Horned Frogs
+46,4,Big 12 Conference,Big 12,2026,2641,Texas Tech Red Raiders
+47,5,Big Ten Conference,Big Ten,2026,26,UCLA Bruins
+48,5,Big Ten Conference,Big Ten,2026,30,USC Trojans
+49,5,Big Ten Conference,Big Ten,2026,77,Northwestern Wildcats
+50,5,Big Ten Conference,Big Ten,2026,84,Indiana Hoosiers
+51,5,Big Ten Conference,Big Ten,2026,120,Maryland Terrapins
+52,5,Big Ten Conference,Big Ten,2026,127,Michigan State Spartans
+53,5,Big Ten Conference,Big Ten,2026,130,Michigan Wolverines
+54,5,Big Ten Conference,Big Ten,2026,135,Minnesota Golden Gophers
+55,5,Big Ten Conference,Big Ten,2026,158,Nebraska Cornhuskers
+56,5,Big Ten Conference,Big Ten,2026,164,Rutgers Scarlet Knights
+57,5,Big Ten Conference,Big Ten,2026,194,Ohio State Buckeyes
+58,5,Big Ten Conference,Big Ten,2026,213,Penn State Nittany Lions
+59,5,Big Ten Conference,Big Ten,2026,264,Washington Huskies
+60,5,Big Ten Conference,Big Ten,2026,275,Wisconsin Badgers
+61,5,Big Ten Conference,Big Ten,2026,356,Illinois Fighting Illini
+62,5,Big Ten Conference,Big Ten,2026,2294,Iowa Hawkeyes
+63,5,Big Ten Conference,Big Ten,2026,2483,Oregon Ducks
+64,5,Big Ten Conference,Big Ten,2026,2509,Purdue Boilermakers
+65,12,Conference USA,CUSA,2026,48,Delaware Blue Hens
+66,12,Conference USA,CUSA,2026,55,Jacksonville State Gamecocks
+67,12,Conference USA,CUSA,2026,98,Western Kentucky Hilltoppers
+68,12,Conference USA,CUSA,2026,166,New Mexico State Aggies
+69,12,Conference USA,CUSA,2026,338,Kennesaw State Owls
+70,12,Conference USA,CUSA,2026,2229,Florida International Panthers
+71,12,Conference USA,CUSA,2026,2335,Liberty Flames
+72,12,Conference USA,CUSA,2026,2393,Middle Tennessee Blue Raiders
+73,12,Conference USA,CUSA,2026,2534,Sam Houston Bearkats
+74,12,Conference USA,CUSA,2026,2623,Missouri State Bears
+75,18,FBS Independents,FBS Indep.,2026,41,UConn Huskies
+76,18,FBS Independents,FBS Indep.,2026,87,Notre Dame Fighting Irish
+77,15,Mid-American Conference,MAC,2026,16,Sacramento State Hornets
+78,15,Mid-American Conference,MAC,2026,113,Massachusetts Minutemen
+79,15,Mid-American Conference,MAC,2026,189,Bowling Green Falcons
+80,15,Mid-American Conference,MAC,2026,193,Miami (OH) RedHawks
+81,15,Mid-American Conference,MAC,2026,195,Ohio Bobcats
+82,15,Mid-American Conference,MAC,2026,2006,Akron Zips
+83,15,Mid-American Conference,MAC,2026,2050,Ball State Cardinals
+84,15,Mid-American Conference,MAC,2026,2084,Buffalo Bulls
+85,15,Mid-American Conference,MAC,2026,2117,Central Michigan Chippewas
+86,15,Mid-American Conference,MAC,2026,2199,Eastern Michigan Eagles
+87,15,Mid-American Conference,MAC,2026,2309,Kent State Golden Flashes
+88,15,Mid-American Conference,MAC,2026,2649,Toledo Rockets
+89,15,Mid-American Conference,MAC,2026,2711,Western Michigan Broncos
+90,17,Mountain West Conference,Mountain West,2026,23,San José State Spartans
+91,17,Mountain West Conference,Mountain West,2026,62,Hawai'i Rainbow Warriors
+92,17,Mountain West Conference,Mountain West,2026,167,New Mexico Lobos
+93,17,Mountain West Conference,Mountain West,2026,2005,Air Force Falcons
+94,17,Mountain West Conference,Mountain West,2026,2439,UNLV Rebels
+95,17,Mountain West Conference,Mountain West,2026,2440,Nevada Wolf Pack
+96,17,Mountain West Conference,Mountain West,2026,2449,North Dakota State Bison
+97,17,Mountain West Conference,Mountain West,2026,2459,Northern Illinois Huskies
+98,17,Mountain West Conference,Mountain West,2026,2638,UTEP Miners
+99,17,Mountain West Conference,Mountain West,2026,2751,Wyoming Cowboys
+100,9,Pac-12 Conference,Pac-12,2026,21,San Diego State Aztecs
+101,9,Pac-12 Conference,Pac-12,2026,36,Colorado State Rams
+102,9,Pac-12 Conference,Pac-12,2026,68,Boise State Broncos
+103,9,Pac-12 Conference,Pac-12,2026,204,Oregon State Beavers
+104,9,Pac-12 Conference,Pac-12,2026,265,Washington State Cougars
+105,9,Pac-12 Conference,Pac-12,2026,278,Fresno State Bulldogs
+106,9,Pac-12 Conference,Pac-12,2026,326,Texas State Bobcats
+107,9,Pac-12 Conference,Pac-12,2026,328,Utah State Aggies
+108,8,Southeastern Conference,SEC,2026,2,Auburn Tigers
+109,8,Southeastern Conference,SEC,2026,8,Arkansas Razorbacks
+110,8,Southeastern Conference,SEC,2026,57,Florida Gators
+111,8,Southeastern Conference,SEC,2026,61,Georgia Bulldogs
+112,8,Southeastern Conference,SEC,2026,96,Kentucky Wildcats
+113,8,Southeastern Conference,SEC,2026,99,LSU Tigers
+114,8,Southeastern Conference,SEC,2026,142,Missouri Tigers
+115,8,Southeastern Conference,SEC,2026,145,Ole Miss Rebels
+116,8,Southeastern Conference,SEC,2026,201,Oklahoma Sooners
+117,8,Southeastern Conference,SEC,2026,238,Vanderbilt Commodores
+118,8,Southeastern Conference,SEC,2026,245,Texas A&M Aggies
+119,8,Southeastern Conference,SEC,2026,251,Texas Longhorns
+120,8,Southeastern Conference,SEC,2026,333,Alabama Crimson Tide
+121,8,Southeastern Conference,SEC,2026,344,Mississippi State Bulldogs
+122,8,Southeastern Conference,SEC,2026,2579,South Carolina Gamecocks
+123,8,Southeastern Conference,SEC,2026,2633,Tennessee Volunteers
+124,1675,Sun Belt Conference,Sun Belt,2026,6,South Alabama Jaguars
+125,1675,Sun Belt Conference,Sun Belt,2026,256,James Madison Dukes
+126,1675,Sun Belt Conference,Sun Belt,2026,276,Marshall Thundering Herd
+127,1675,Sun Belt Conference,Sun Belt,2026,290,Georgia Southern Eagles
+128,1675,Sun Belt Conference,Sun Belt,2026,295,Old Dominion Monarchs
+129,1675,Sun Belt Conference,Sun Belt,2026,309,Louisiana Ragin' Cajuns
+130,1675,Sun Belt Conference,Sun Belt,2026,324,Coastal Carolina Chanticleers
+131,1675,Sun Belt Conference,Sun Belt,2026,2026,App State Mountaineers
+132,1675,Sun Belt Conference,Sun Belt,2026,2032,Arkansas State Red Wolves
+133,1675,Sun Belt Conference,Sun Belt,2026,2247,Georgia State Panthers
+134,1675,Sun Belt Conference,Sun Belt,2026,2348,Louisiana Tech Bulldogs
+135,1675,Sun Belt Conference,Sun Belt,2026,2433,UL Monroe Warhawks
+136,1675,Sun Belt Conference,Sun Belt,2026,2572,Southern Miss Golden Eagles
+137,1675,Sun Belt Conference,Sun Belt,2026,2653,Troy Trojans

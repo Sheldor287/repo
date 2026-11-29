@@ -1,6 +1,7 @@
 import requests
 import pandas as pd
 from urllib.parse import urlparse
+from psycopg import sql
 
 
 ESPN_FBS_TEAMS_URL = (
@@ -60,3 +61,54 @@ def get_fbs_teams(season: int) -> pd.DataFrame:
 
     df = pd.DataFrame(teams).sort_values("team").reset_index(drop=True)
     return df[~df['team_id'].isin(INVALID_TEAM_IDS)].reset_index(drop=True)
+
+def insert_dataframe(conn, df, table, schema, conflict="error"):
+    if df.empty:
+        return
+    # Retrieve primary-key columns from PostgreSQL
+    pk_query = """
+        SELECT a.attname
+        FROM pg_index i
+        JOIN pg_attribute a
+            ON a.attrelid = i.indrelid
+            AND a.attnum = ANY(i.indkey)
+        WHERE i.indrelid = %s::regclass
+            AND i.indisprimary
+        ORDER BY array_position(i.indkey, a.attnum);
+    """
+    # Get Primary Keys
+    with conn.cursor() as cur:
+        cur.execute(pk_query, (f'"{schema}"."{table}"',))
+        primary_keys = [row[0] for row in cur.fetchall()]
+    if conflict == "update" and not primary_keys:
+        raise ValueError(f"{schema}.{table} has no primary key.")
+    columns = list(df.columns)
+    if conflict == "update":
+        update_columns = [col for col in columns if col not in primary_keys]
+        if not update_columns:
+            raise ValueError("No non-primary-key columns available to update.")
+    # Main INSERT function 
+    query = sql.SQL("INSERT INTO {}.{} ({}) VALUES ({})").format(
+        sql.Identifier(schema),
+        sql.Identifier(table),
+        sql.SQL(", ").join(map(sql.Identifier, columns)),
+        sql.SQL(", ").join(sql.Placeholder() for _ in columns)
+    )
+    if conflict == "ignore":
+        query += sql.SQL(" ON CONFLICT DO NOTHING")
+    elif conflict == "update":
+        query += sql.SQL(" ON CONFLICT ({}) DO UPDATE SET {}").format(
+            sql.SQL(", ").join(map(sql.Identifier, primary_keys)),
+            sql.SQL(", ").join(
+                sql.SQL("{} = EXCLUDED.{}").format(
+                    sql.Identifier(col),
+                    sql.Identifier(col)
+                )
+                for col in update_columns
+            )
+        )
+    elif conflict != "error":
+        raise ValueError(f"Unsupported conflict policy: {conflict}")
+    with conn.cursor() as cur:
+        cur.executemany(query, df.itertuples(index=False, name=None))
+    conn.commit()
