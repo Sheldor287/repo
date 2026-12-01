@@ -1,3 +1,4 @@
+# Notes:
 IMS for:
     - Infrastructure
     - Data Strategy
@@ -21,7 +22,7 @@ We want to do PMR, BERs, etc. to all folks. This data is viewed by everyone.
 We need to document the degree to which data is validated: We need a process structure to ensure human in the loop data is validated. 
 
 
-### What are we proving with this MVP?
+## What are we proving with this MVP?
 
 - How do users interact with data?
     - Management?
@@ -33,4 +34,9 @@ We need to document the degree to which data is validated: We need a process str
 
 
 
-# Q: If we already have the data today, why do I need this?
+## Q: If we already have the data today, why do I need this?
+
+A: Because we don't have this data today. If we do, it's so hidden and slow to access that it practically doesn't exist. Beyond that, having organized, centeralized data provides speed to decision, eliminates man hours spent to data cleaning, and provides a true authoratative source of data. We *might* have data, but we don't have a system of record, so there's no gaurentee that data that we have is correct. 
+    1. We need to know that we have data. The extend to data we have is fundamentally unknown at the directorate scale. 
+    2. Data needs to be actionable, quickly.
+    3. Data needs to be correct. 
