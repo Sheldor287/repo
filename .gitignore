@@ -15,3 +15,5 @@ __pycache__/
 
 # myfolders
 starcraft2
+
+*.egg-info
