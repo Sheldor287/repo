@@ -2,6 +2,9 @@
 .env
 .env.local
 
+.vscode
+settings.json
+
 # logs and cache
 *.pyc
 __pycache__/
