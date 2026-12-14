@@ -35,3 +35,11 @@ int main(void) {
 
     return 0;
 }
+
+// Expect an int: %d
+// Expect a float: %f
+// Expect a double: %lf
+// Expect a char: %c
+// Expect a string: %s
+// Expect a pointer: %p
+// Expect a size_t (unsigned int): %zu
