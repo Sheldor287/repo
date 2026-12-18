@@ -3,7 +3,7 @@
 .env.local
 
 .vscode
-settings.json
+
 
 # logs and cache
 *.pyc
