@@ -56,8 +56,25 @@ RENAMES = {
         "awayPregameElo": "away_pregame_elo",
         "awayPostgameElo": "away_postgame_elo",
         "excitementIndex": "excitement_index",
-    }
+    },
+    "PLAY_RENAMES": {
+        "id": "play_id",
+        "driveId": "drive_id", 
+        "gameId": "game_id",
+        "driveNumber": "drive_number",
+        "playNumber": "play_number",
+        "offenseScore": "offense_score",
+        "defenseScore": "defense_score",
+        "offenseTimeouts": "offense_timeouts",
+        "defenseTimeouts": "defense_timeouts",
+        "yardsToGoal": "yards_to_goal",
+        "yardsGained": "yards_gained",
+        "playType": "play_type",
+        "playText": "play_text",
+    },
+    "PLAY_REMOVES": ["defenseConference", "offenseConference", "home", "away"],
 }
+
 DATA_FILES = {
     "teams": "full_teams.json",
     "conferences": "team_conferences.json",
