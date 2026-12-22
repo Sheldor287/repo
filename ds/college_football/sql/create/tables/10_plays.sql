@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS fbs.plays (
     down                    SMALLINT,
     distance                SMALLINT,
     yardline                SMALLINT,
-    yards_to_goal            SMALLINT,
+    yards_to_goal           SMALLINT,
     yards_gained            SMALLINT,
     scoring                 BOOLEAN,
     play_type               VARCHAR(31),
