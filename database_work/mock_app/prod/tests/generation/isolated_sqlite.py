@@ -5,8 +5,8 @@ backend = Path.cwd().parents[1]/"backend"
 data_dir = Path.cwd().parents[0]/"test_data"
 db_path = f"sqlite:///{data_dir}/mbse_sim.db"
 sys.path.insert(0, str(backend))
-from app.models.database import MBSE
-import app.models
+from prod.app.models.database import MBSE
+import prod.app.models
 
 engine = create_engine(db_path, echo=True)
 

@@ -1,9 +1,7 @@
 # local environment variables
 .env
 .env.local
-
 .vscode
-
 
 # logs and cache
 *.pyc
@@ -12,6 +10,7 @@ __pycache__/
 
 # sqlite databases
 *.sqlite
+bible/*.json
 
 # myfolders
 starcraft2

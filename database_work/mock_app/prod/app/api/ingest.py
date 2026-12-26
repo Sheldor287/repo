@@ -15,16 +15,16 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy import select
 from sqlalchemy.orm import Session, selectinload
 
-from app.db.session import get_db
-from app.domain_catalog import CURRENT_CONTRACT_VERSION, entity_domain
-from app.models.enum_objects import GovernanceStatus, PromotionStatus, ValidationStatus
-from app.models.ingest import (
+from prod.app.db.session import get_db
+from prod.app.domain_catalog import CURRENT_CONTRACT_VERSION, entity_domain
+from prod.app.models.enum_objects import GovernanceStatus, PromotionStatus, ValidationStatus
+from prod.app.models.ingest import (
     StagingRecord,
     StagingUpload,
     ValidationRun,
 )
-from app.services.domain_validation import validate_domain_record
-from app.services.govern import record_governance_decision
+from prod.app.services.domain_validation import validate_domain_record
+from prod.app.services.govern import record_governance_decision
 
 router = APIRouter(prefix="/api/ingest", tags=["ingest"])
 

@@ -11,8 +11,8 @@ from sqlalchemy.schema import CreateSchema
 repo_root = Path(__file__).resolve().parents[4]/"prod/backend"
 sys.path.insert(0, str(repo_root))
 
-from app.models.database import MBSE
-import app.models  # Ensure all model classes are registered
+from prod.app.models.database import MBSE
+import prod.app.models  # Ensure all model classes are registered
 
 
 DATABASE_URL = os.environ["PG_CONN"]

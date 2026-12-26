@@ -9,8 +9,8 @@ import pytest
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-import app.db.session as db_session
-import app.main as app_main
+import prod.app.db.session as db_session
+import prod.app.main as app_main
 
 
 class LocalASGITestClient:

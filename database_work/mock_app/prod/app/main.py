@@ -7,13 +7,13 @@ from typing import AsyncIterator
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
 
-from app.api.domain import router as domain_router
-from app.api.ingest import router as ingest_router
-from app.db.migrations import migrate_prototype_schema
-from app.db.session import engine
-from app.models.database import Base, MBSE
-from app.models.ingest import StagingRecord, StagingUpload  # noqa: F401
-import app.models  # noqa: F401  # register all MBSE models with metadata
+from prod.app.api.domain import router as domain_router
+from prod.app.api.ingest import router as ingest_router
+from prod.app.db.migrations import migrate_prototype_schema
+from prod.app.db.session import engine
+from prod.app.models.database import Base, MBSE
+from prod.app.models.ingest import StagingRecord, StagingUpload  # noqa: F401
+import prod.app.models  # noqa: F401  # register all MBSE models with metadata
 
 
 @asynccontextmanager

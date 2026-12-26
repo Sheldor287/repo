@@ -6,8 +6,8 @@ from datetime import datetime, timezone
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.models.enum_objects import GovernanceStatus, PromotionStatus, ValidationStatus
-from app.models.ingest import DomainRecord, GovernanceDecision, StagingRecord, StagingUpload
+from prod.app.models.enum_objects import GovernanceStatus, PromotionStatus, ValidationStatus
+from prod.app.models.ingest import DomainRecord, GovernanceDecision, StagingRecord, StagingUpload
 
 
 def resolve_authority(db: Session, domain_key: str, entity_type: str) -> tuple[str, str | None]:

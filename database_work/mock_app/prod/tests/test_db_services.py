@@ -4,11 +4,11 @@ import pytest
 from sqlalchemy import create_engine, inspect, text
 from sqlalchemy.orm import Session
 
-from app.db.migrations import migrate_prototype_schema
-from app.db.session import create_app_engine
-from app.domain_catalog import entity_domain
-from app.models.database import Base
-from app.services.domain_validation import validate_domain_record
+from prod.app.db.migrations import migrate_prototype_schema
+from prod.app.db.session import create_app_engine
+from prod.app.domain_catalog import entity_domain
+from prod.app.models.database import Base
+from prod.app.services.domain_validation import validate_domain_record
 
 
 def test_engine_supports_sqlite_and_rejects_unknown_backends():

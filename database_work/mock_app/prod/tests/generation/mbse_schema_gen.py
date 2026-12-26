@@ -6,20 +6,20 @@ from uuid import uuid4
 from sqlalchemy import create_engine, func, select
 from sqlalchemy.orm import Session
 from sqlalchemy.schema import CreateSchema
-from database_work.prod.app.models.database import MBSE
-from database_work.prod.app.models.enum_objects import GovernanceStatus, RecordType
-from database_work.prod.app.models.mbse.engineering_model import EngineeringModel
-from database_work.prod.app.models.mbse.model_version import ModelVersion
-from database_work.prod.app.models.mbse.object_definition import ObjectDefinition
-from database_work.prod.app.models.mbse.relationship_definition import RelationshipDefinition
-from database_work.prod.app.models.mbse.instance_definition import InstanceDefinition
-from database_work.prod.app.models.mbse.object_relationship import ObjectRelationship
-from database_work.prod.app.models.mbse.relationship_endpoint import RelationshipEndpoint
-from database_work.prod.app.models.mbse.object_instance_property import ObjectInstanceProperty
-from database_work.prod.app.models.mbse.relationship_instance_property import RelationshipInstanceProperty
-from database_work.prod.app.models.mbse.stereotype import Stereotype
-from database_work.prod.app.models.mbse.applied_stereotype import AppliedStereotype
-from database_work.prod.app.models.mbse.class_taxonomy import ClassTaxonomy
+from prod.app.models.database import MBSE
+from prod.app.models.enum_objects import GovernanceStatus, RecordType
+from prod.app.models.mbse.engineering_model import EngineeringModel
+from prod.app.models.mbse.model_version import ModelVersion
+from prod.app.models.mbse.object_definition import ObjectDefinition
+from prod.app.models.mbse.relationship_definition import RelationshipDefinition
+from prod.app.models.mbse.instance_definition import InstanceDefinition
+from prod.app.models.mbse.object_relationship import ObjectRelationship
+from prod.app.models.mbse.relationship_endpoint import RelationshipEndpoint
+from prod.app.models.mbse.object_instance_property import ObjectInstanceProperty
+from prod.app.models.mbse.relationship_instance_property import RelationshipInstanceProperty
+from prod.app.models.mbse.stereotype import Stereotype
+from prod.app.models.mbse.applied_stereotype import AppliedStereotype
+from prod.app.models.mbse.class_taxonomy import ClassTaxonomy
 """
 Generate synthetic records for the MBSE SQLAlchemy models in PostgreSQL.
 

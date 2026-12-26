@@ -6,8 +6,8 @@ from uuid import UUID
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.domain_catalog import REFERENCE_RULES, validate_record
-from app.models.ingest import DomainRecord
+from prod.app.domain_catalog import REFERENCE_RULES, validate_record
+from prod.app.models.ingest import DomainRecord
 
 
 def validate_domain_record(

@@ -1,0 +1,72 @@
+{
+    "peopleGroups":{
+            "key":{
+                "member": "isMember",
+                "events_dev": "relatedEvents"
+            },
+            "map": {
+                "member": "people",
+                "events_dev": "events"
+            }},
+    "verses": {
+        "key": {
+            "chapter": "inChapter",
+            "book": "inBook",
+            "event": "containsEvent",
+            "people": "involvesPeople",
+            "definitions": "hasDefinition"
+            },
+        "map": {
+            "chapter": "chapters",
+            "book": "books",
+            "event": "events",
+            "people": "people",
+            "definitions": "definitions"
+        }},
+    "events": {
+        "key": {
+            "participants": "hasParticipant",
+            "people (from verses)": "peopleFromVerses",
+            "definitions": "hasDefinition"
+        },
+        "map": {
+            "participants": "people",
+            "people (from verses)": "people",
+            "definitions": "definitions"
+        }
+    },
+    "books": {
+        "key": {
+            "chapters": "hasChapter"
+        },
+        "map": {
+            "chapters": "chapters"
+        }
+    },
+    "chapters": {
+        "key": {
+            "writer": "hasWriter",
+            "verses": "hasVerse"
+        },
+        "map": {
+            "writer": "people",
+            "verses": "verses"
+        }
+    },
+    "definitions": {
+        "key": {
+            "citation": "hasCitation"
+        },
+        "map": {
+            "citation": "verses"
+        }
+    },
+    "people": {
+        "key": {
+            "definitions": "hasDefinition"
+        },
+        "map": {
+            "definitions": "definitions"
+        }
+    }
+}

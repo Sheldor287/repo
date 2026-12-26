@@ -6,9 +6,9 @@ from fastapi import APIRouter, Depends, Query
 from sqlalchemy import and_, func, select
 from sqlalchemy.orm import Session
 
-from app.db.session import get_db
-from app.domain_catalog import catalog_response
-from app.models.ingest import DomainRecord
+from prod.app.db.session import get_db
+from prod.app.domain_catalog import catalog_response
+from prod.app.models.ingest import DomainRecord
 
 router = APIRouter(prefix="/api", tags=["domain data"])
 

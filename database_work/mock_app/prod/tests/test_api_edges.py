@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from uuid import uuid4
 
-from app.api.ingest import EXPECTED_COLUMNS, parse_csv
+from prod.app.api.ingest import EXPECTED_COLUMNS, parse_csv
 from fastapi import HTTPException
 import pytest
 
